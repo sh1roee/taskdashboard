@@ -1,0 +1,14 @@
+{
+  // Suppress VS Code CSS language server warnings for Tailwind directives.
+  // @tailwind, @apply, @layer are valid PostCSS/Tailwind syntax but unknown
+  // to the standard CSS validator. The actual build via PostCSS is unaffected.
+  "css.validate": false,
+  "scss.validate": false,
+  "less.validate": false,
+
+  // Tailwind CSS IntelliSense — tell it where the config lives
+  "tailwindCSS.experimental.configFile": "./tailwind.config.ts",
+
+  // TypeScript: use the workspace version
+  "typescript.tsdk": "node_modules/typescript/lib"
+}
